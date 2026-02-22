@@ -1,0 +1,10 @@
+# Database
+database/*.db
+
+# Uploaded user files
+uploads/photos/*
+uploads/documents/*
+
+# Keep the folder structure
+!uploads/photos/.gitkeep
+!uploads/documents/.gitkeep
